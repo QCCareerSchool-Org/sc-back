@@ -1,5 +1,5 @@
 import { winston } from '../frameworks/winston/index.js';
-import { privateKey, publicKey } from '../keys.js';
+import { jwtSecret, privateKey, publicKey } from '../keys.js';
 import { ZLibCompressionService } from './compression/zlibCompressionService.js';
 import { EnvironmentConfigService } from './config/environmentConfigService.js';
 import { NodeCryptoService } from './crypto/nodeCryptoService.js';
@@ -33,7 +33,7 @@ export const dateService = new DateService();
 export const telephoneNumberService = new TelephoneNumberService();
 export const passwordService = new PasswordService();
 export const ipaddrJSIPAddressService = new IpaddrJSIPAddressService();
-export const jwtService = new JWTService(privateKey, publicKey);
+export const jwtService = new JWTService(privateKey, publicKey, jwtSecret);
 export const studentService = new StudentService();
 export const gradeService = new GradeService();
 export const zLibcompressionService = new ZLibCompressionService();
