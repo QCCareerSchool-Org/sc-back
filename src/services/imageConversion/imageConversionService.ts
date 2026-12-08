@@ -10,7 +10,7 @@ export class ImageConversionService implements IImageConversionService {
     try {
       const input = new Uint8Array(buffer.buffer, buffer.byteOffset, buffer.byteLength);
       const converted = await heicConvert({
-        buffer: input as unknown as ArrayBufferLike,
+        buffer: input,
         format: 'JPEG',
         quality: 1,
       });

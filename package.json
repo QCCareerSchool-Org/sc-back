@@ -65,7 +65,7 @@
     "jsonwebtoken": "^9.0.3",
     "maxmind": "^4.3.29",
     "multer": "^1.4.5-lts.2",
-    "nodemailer": "^8.0.11",
+    "nodemailer": "^10.6.4",
     "promise-audioconcat": "^1.0.2",
     "qs": "^6.17.1",
     "sanitize-html": "^2.18.2",
