@@ -1,5 +1,5 @@
 import { prisma } from '../../frameworks/prisma/index.js';
-import { axiosHttpService, dateService, environmentConfigService, extractZipUnzipService, fileTypeMimeTypeService, nodeFileService, nodeMailerEmailService, sanitizerService, uuidService, winstonLoggerService } from '../../services/index.js';
+import { axiosHttpService, dateService, environmentConfigService, fileTypeMimeTypeService, nodeFileService, nodeMailerEmailService, sanitizerService, uuidService, winstonLoggerService, yauzlUnzipService } from '../../services/index.js';
 import { CloseNewSubmissionReturnInteractor } from './closeNewSubmissionReturnInteractor.js';
 import { DeleteAllNewSubmissionsInteractor } from './deleteAllNewSubmissionsInteractor.js';
 import { DeleteEnrollmentInteractor } from './deleteEnrollmentInteractor.js';
@@ -138,9 +138,9 @@ export const saveUnitInteractor = new SaveUnitInteractor(prisma, uuidService, da
 export const deleteUnitInteractor = new DeleteUnitInteractor(prisma, uuidService, winstonLoggerService);
 
 export const getMaterialInteractor = new GetMaterialInteractor(prisma, uuidService, dateService, winstonLoggerService);
-export const insertMaterialInteractor = new InsertMaterialInteractor(prisma, uuidService, axiosHttpService, nodeFileService, extractZipUnzipService, fileTypeMimeTypeService, sanitizerService, dateService, environmentConfigService, winstonLoggerService);
+export const insertMaterialInteractor = new InsertMaterialInteractor(prisma, uuidService, axiosHttpService, nodeFileService, yauzlUnzipService, fileTypeMimeTypeService, sanitizerService, dateService, environmentConfigService, winstonLoggerService);
 export const saveMaterialInteractor = new SaveMaterialInteractor(prisma, uuidService, dateService, winstonLoggerService);
-export const replaceMaterialContentInteractor = new ReplaceMaterialContentInteractor(prisma, uuidService, nodeFileService, extractZipUnzipService, dateService, environmentConfigService, winstonLoggerService);
+export const replaceMaterialContentInteractor = new ReplaceMaterialContentInteractor(prisma, uuidService, nodeFileService, yauzlUnzipService, dateService, environmentConfigService, winstonLoggerService);
 export const replaceMaterialImageInteractor = new ReplaceMaterialImageInteractor(prisma, uuidService, nodeFileService, dateService, environmentConfigService, winstonLoggerService);
 export const deleteMaterialImageInteractor = new DeleteMaterialImageInteractor(prisma, uuidService, nodeFileService, dateService, environmentConfigService, winstonLoggerService);
 export const deleteMaterialInteractor = new DeleteMaterialInteractor(prisma, uuidService, nodeFileService, environmentConfigService, winstonLoggerService);

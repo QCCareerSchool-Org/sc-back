@@ -19,7 +19,7 @@ import { SanitizerService } from './sanitizer/sanitizerService.js';
 import { FisherYatesShuffleService } from './shuffle/fisherYatesShuffleService.js';
 import { StudentService } from './student/studentService.js';
 import { TelephoneNumberService } from './telephoneNumber/telephoneNumberService.js';
-import { ExtractZipUnzipService } from './unzip/extractZipUnzipService.js';
+import { YauzlUnzipService } from './unzip/yauzlUnzipService.js';
 import { UUIDService } from './uuid/uuidService.js';
 
 // service singletons
@@ -41,7 +41,7 @@ export const fisherYatesShuffleService = new FisherYatesShuffleService();
 export const uuidService = new UUIDService();
 export const sanitizerService = new SanitizerService();
 export const axiosHttpService = new AxiosHttpService();
-export const extractZipUnzipService = new ExtractZipUnzipService();
+export const yauzlUnzipService = new YauzlUnzipService();
 export const fileTypeMimeTypeService = new FileTypeMimeTypeService();
 export const emailValidatorService = new EmailValidatorService();
 export const intervalService = new IntervalService();
